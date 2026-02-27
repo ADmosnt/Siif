@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "Operador": {
+      "type": "integer"
+    },
+    "Codigo_Laboratorio": {
+      "type": "integer"
+    },
+    "Codigo_Producto": {
+      "type": "integer"
+    },
+    "Categoria": {
+      "type": "string"
+    },
+    "id_tipo_Producto": {
+      "type": "integer"
+    },
+    "Nombre_Producto": {
+      "type": "string"
+    },
+    "Linea_Productos_RFV": {
+      "type": "string"
+    },
+    "Presentación_Prod": {
+      "type": "string"
+    },
+    "Precio_Producto": {
+      "type": "string"
+    },
+    "Id_Mayorista": {
+      "type": "string"
+    },
+    "Nombre_Mayorista": {
+      "type": "string"
+    },
+    "porc_Descuento": {
+      "type": "string"
+    },
+    "Operacion": {
+      "type": "string"
+    },
+    "Estatus": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "Operador",
+    "Codigo_Laboratorio",
+    "Codigo_Producto",
+    "Categoria",
+    "id_tipo_Producto",
+    "Nombre_Producto",
+    "Linea_Productos_RFV",
+    "Presentación_Prod",
+    "Precio_Producto",
+    "Id_Mayorista",
+    "Nombre_Mayorista",
+    "porc_Descuento",
+    "Operacion",
+    "Estatus"
+  ]
+}

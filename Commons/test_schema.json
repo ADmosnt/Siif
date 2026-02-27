@@ -1,0 +1,26 @@
+{
+	"$schema": "http://json-schema.org/draft-06/schema#",
+	"title": "Esquema validador para: INSUMO",
+	"description": "Este esquema se utiliza para validar todos los JSON asociados a la carga de INSUMO",
+	"type": "object",
+	"properties": {
+		"nombre": {
+			"description": "something",
+			"type": "string",
+			"minLength": 2,
+			"maxLength": 10
+			
+		},
+		"apellido": {
+			"description": "something",
+			"type": "string",
+			"minLength": 0,
+			"maxLength": 10
+		}
+	},
+	"required": [
+		"nombre",
+		"apellido"
+	
+	]
+}

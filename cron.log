@@ -1,0 +1,1701 @@
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+
+In Connection.php line 664:
+                                                                               
+  SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error i  
+  n your SQL syntax; check the manual that corresponds to your MariaDB server  
+   version for the right syntax to use near ' productoFacturado = productoFac  
+  turado + 0, porce_cobertura = ( (cant_realizada ' at line 1 (SQL: UPDATE `t  
+  _cobertura_rfv` SET cant_esperada = cant_esperada + 0, cant_realizada = can  
+  t_realizada + 0, monto_facturado = monto_facturado + 0.00, cant_ordenes_rea  
+  lizadas = cant_ordenes_realizadas + 0, cant_ordenes_parciales = cant_ordene  
+  s_parciales + 1, monto_esperado = monto_esperado + 10314.12, productoEspera  
+  do = productoEsperado + , productoFacturado = productoFacturado + 0, porce_  
+  cobertura = ( (cant_realizada + cant_esperada - cant_esperada)*100/(cant_re  
+  alizada + cant_esperada)), fechaRegistro = '2019-10-09 23:50:03' WHERE MONT  
+  H(`fechaRegistro`) = MONTH('2019-10-09 23:50:03') AND `idRFV` = 'DEMORFV4')  
+                                                                               
+
+In Connection.php line 452:
+                                                                               
+  SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error i  
+  n your SQL syntax; check the manual that corresponds to your MariaDB server  
+   version for the right syntax to use near ' productoFacturado = productoFac  
+  turado + 0, porce_cobertura = ( (cant_realizada ' at line 1                  
+                                                                               
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+
+In Connection.php line 664:
+                                                                               
+  SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error i  
+  n your SQL syntax; check the manual that corresponds to your MariaDB server  
+   version for the right syntax to use near ' productoFacturado = productoFac  
+  turado + 0, porce_cobertura = ( (cant_realizada ' at line 1 (SQL: UPDATE `t  
+  _cobertura_rfv` SET cant_esperada = cant_esperada + 0, cant_realizada = can  
+  t_realizada + 0, monto_facturado = monto_facturado + 0.00, cant_ordenes_rea  
+  lizadas = cant_ordenes_realizadas + 0, cant_ordenes_parciales = cant_ordene  
+  s_parciales + 1, monto_esperado = monto_esperado + 4.00, productoEsperado =  
+   productoEsperado + , productoFacturado = productoFacturado + 0, porce_cobe  
+  rtura = ( (cant_realizada + cant_esperada - cant_esperada)*100/(cant_realiz  
+  ada + cant_esperada)), fechaRegistro = '2020-04-29 23:50:01' WHERE MONTH(`f  
+  echaRegistro`) = MONTH('2020-04-29 23:50:01') AND `idRFV` = 'TURBOFRESH2')   
+                                                                               
+
+In Connection.php line 452:
+                                                                               
+  SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error i  
+  n your SQL syntax; check the manual that corresponds to your MariaDB server  
+   version for the right syntax to use near ' productoFacturado = productoFac  
+  turado + 0, porce_cobertura = ( (cant_realizada ' at line 1                  
+                                                                               
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+
+In UpdateCoberturaRFV.php line 89:
+                                                       
+  Trying to access array offset on value of type null  
+                                                       
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+
+In UpdateCoberturaRFV.php line 89:
+                                                       
+  Trying to access array offset on value of type null  
+                                                       
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+
+In Connection.php line 664:
+                                                                               
+  SQLSTATE[22012]: Division by zero: 1365 Division by 0 (SQL: UPDATE `t_cober  
+  tura_rfv` SET cant_esperada = cant_esperada + 0, cant_realizada = cant_real  
+  izada + 0, monto_facturado = monto_facturado + 0.00, cant_ordenes_realizada  
+  s = cant_ordenes_realizadas + 0, cant_ordenes_parciales = cant_ordenes_parc  
+  iales + 1, monto_esperado = monto_esperado + 36099.42, productoEsperado = p  
+  roductoEsperado + 14, productoFacturado = productoFacturado + 0, porce_cobe  
+  rtura = ( (cant_realizada + cant_esperada - cant_esperada)*100/(cant_realiz  
+  ada + cant_esperada)), fechaRegistro = '2021-07-30 19:50:02' WHERE MONTH(`f  
+  echaRegistro`) = MONTH('2021-07-30 19:50:02') AND `idRFV` = 'DEMO5')         
+                                                                               
+
+In Connection.php line 458:
+                                                         
+  SQLSTATE[22012]: Division by zero: 1365 Division by 0  
+                                                         
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+
+Content-type: text/html; charset=UTF-8
+

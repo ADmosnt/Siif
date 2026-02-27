@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "Operador": {
+      "type": "integer"
+    },
+    "Codigo_Laboratorio": {
+      "type": "integer"
+    },
+    "Identificacion_RFV": {
+      "type": "string"
+    },
+    "Nombres_RFV": {
+      "type": "string"
+    },
+    "Apellidos_RFV": {
+      "type": "string"
+    },
+    "Ranking": {
+      "type": "integer"
+    },
+    "Linea_Productos_RFV": {
+      "type": "string"
+    },
+    "Idcliente": {
+      "type": "string"
+    },
+    "NombresCliente": {
+      "type": "string"
+    },
+    "Apellidos_Cliente": {
+      "type": "string"
+    },
+    "Nombre_Muestra_Material": {
+      "type": "string"
+    },
+    "IdLote": {
+      "type": "integer"
+    },
+    "Cantidad_Muestra": {
+      "type": "integer"
+    },
+    "Operacion": {
+      "type": "string"
+    },
+    "Estatus": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "Operador",
+    "Codigo_Laboratorio",
+    "Identificacion_RFV",
+    "Nombres_RFV",
+    "Apellidos_RFV",
+    "Ranking",
+    "Linea_Productos_RFV",
+    "Idcliente",
+    "NombresCliente",
+    "Apellidos_Cliente",
+    "Nombre_Muestra_Material",
+    "IdLote",
+    "Cantidad_Muestra",
+    "Operacion",
+    "Estatus"
+  ]
+}
